@@ -1,0 +1,13 @@
+:root{--bg:#0b1020;--fg:#fff;--card:#111933;--muted:#a3e7ff;--line:#1f2a4d}
+*{box-sizing:border-box}html,body{padding:0;margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--muted);text-decoration:none}.container{max-width:960px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0d1530;color:#fff;margin:6px 0 10px}
+.btn{display:inline-block;padding:12px 16px;border-radius:10px;border:1px solid var(--line);background:#0d2a4a;color:#fff;font-weight:700;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.badge{padding:2px 8px;border-radius:999px;background:#374151}.small{font-size:12px;opacity:.8}
+label{display:block;font-size:14px;margin-top:4px;margin-bottom:4px}.hint{font-size:12px;opacity:.8;margin-top:4px}
+header.app{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+h1{margin:0 0 4px 0}h2{margin:8px 0 16px}
+.skeleton{height:120px;border-radius:12px;background:linear-gradient(90deg,#1a2444,#283a6e,#1a2444);background-size:200% 100%;animation:shimmer 1.2s infinite}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
